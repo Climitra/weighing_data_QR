@@ -1,8 +1,8 @@
 {
  "app": "proximate-weighing-names",
- "updated": "2026-11-28T13:32:17+05:30",
+ "updated": "2026-12-01T12:32:15+05:30",
  "source": "sample_code / Name Tags",
- "count": 1102,
+ "count": 1135,
  "names": {
   "T01": {
    "name": "SUMRASAR-JB1-20261003",
@@ -6180,7 +6180,200 @@
   "T1107": {
    "name": "KRUSHI-COTTON-01",
    "supplier": "Climitra Lab Portal · Krushi Sarth",
-   "date": "2026-11-25"
+   "date": "2026-11-25",
+   "urgent": "URGENT"
+  },
+  "T1108": {
+   "name": "TN/13/01",
+   "supplier": "Climitra Lab Portal · Balakrishnan, Chinnathambi, jalaluddin, Veerapatharan",
+   "date": "2026-11-05"
+  },
+  "T1109": {
+   "name": "TN/13/02",
+   "supplier": "Climitra Lab Portal · Balakrishnan, Chinnathambi, jalaluddin, Veerapatharan",
+   "date": "2026-11-05"
+  },
+  "T1110": {
+   "name": "TN/13/03",
+   "supplier": "Climitra Lab Portal · Balakrishnan, Chinnathambi, jalaluddin, Veerapatharan",
+   "date": "2026-11-05"
+  },
+  "T1111": {
+   "name": "TN/13/04",
+   "supplier": "Climitra Lab Portal · Balakrishnan, Chinnathambi, jalaluddin, Veerapatharan",
+   "date": "2026-11-05"
+  },
+  "T1112": {
+   "name": "TN/13/05",
+   "supplier": "Climitra Lab Portal · Balakrishnan, Chinnathambi, jalaluddin, Veerapatharan",
+   "date": "2026-11-05"
+  },
+  "T1113": {
+   "name": "TN/13/06",
+   "supplier": "Climitra Lab Portal · Balakrishnan, Chinnathambi, jalaluddin, Veerapatharan",
+   "date": "2026-11-05"
+  },
+  "T1114": {
+   "name": "NO-261117-S1",
+   "supplier": "Tata 500 PO dMRV · Naliya OWN",
+   "date": "2026-11-17",
+   "urgent": "URGENT"
+  },
+  "T1115": {
+   "name": "NO-261117-S2",
+   "supplier": "Tata 500 PO dMRV · Naliya OWN",
+   "date": "2026-11-17",
+   "urgent": "URGENT"
+  },
+  "T1116": {
+   "name": "NO-261117-S3",
+   "supplier": "Tata 500 PO dMRV · Naliya OWN",
+   "date": "2026-11-17",
+   "urgent": "URGENT"
+  },
+  "T1117": {
+   "name": "NO-261118-S1",
+   "supplier": "Tata 500 PO dMRV · Naliya OWN",
+   "date": "2026-11-18",
+   "urgent": "URGENT"
+  },
+  "T1118": {
+   "name": "NO-261118-S2",
+   "supplier": "Tata 500 PO dMRV · Naliya OWN",
+   "date": "2026-11-18",
+   "urgent": "URGENT"
+  },
+  "T1119": {
+   "name": "NO-261118-S3",
+   "supplier": "Tata 500 PO dMRV · Naliya OWN",
+   "date": "2026-11-18",
+   "urgent": "URGENT"
+  },
+  "T1120": {
+   "name": "NO-261119-S1",
+   "supplier": "Tata 500 PO dMRV · Naliya OWN",
+   "date": "2026-11-19",
+   "urgent": "URGENT"
+  },
+  "T1121": {
+   "name": "NO-261119-S2",
+   "supplier": "Tata 500 PO dMRV · Naliya OWN",
+   "date": "2026-11-19",
+   "urgent": "URGENT"
+  },
+  "T1122": {
+   "name": "NO-261119-S3",
+   "supplier": "Tata 500 PO dMRV · Naliya OWN",
+   "date": "2026-11-19",
+   "urgent": "URGENT"
+  },
+  "T1123": {
+   "name": "NO-261121-S1",
+   "supplier": "Tata 500 PO dMRV · Naliya OWN",
+   "date": "2026-11-21",
+   "urgent": "URGENT"
+  },
+  "T1124": {
+   "name": "NO-261121-S2",
+   "supplier": "Tata 500 PO dMRV · Naliya OWN",
+   "date": "2026-11-21",
+   "urgent": "URGENT"
+  },
+  "T1125": {
+   "name": "NO-261121-S3",
+   "supplier": "Tata 500 PO dMRV · Naliya OWN",
+   "date": "2026-11-21",
+   "urgent": "URGENT"
+  },
+  "T1126": {
+   "name": "NO-261122-S1",
+   "supplier": "Tata 500 PO dMRV · Naliya OWN",
+   "date": "2026-11-22",
+   "urgent": "URGENT"
+  },
+  "T1127": {
+   "name": "NO-261122-S2",
+   "supplier": "Tata 500 PO dMRV · Naliya OWN",
+   "date": "2026-11-22",
+   "urgent": "URGENT"
+  },
+  "T1128": {
+   "name": "NO-261122-S3",
+   "supplier": "Tata 500 PO dMRV · Naliya OWN",
+   "date": "2026-11-22",
+   "urgent": "URGENT"
+  },
+  "T1129": {
+   "name": "NO-261123-S1",
+   "supplier": "Tata 500 PO dMRV · Naliya OWN",
+   "date": "2026-11-23",
+   "urgent": "URGENT"
+  },
+  "T1130": {
+   "name": "NO-261123-S2",
+   "supplier": "Tata 500 PO dMRV · Naliya OWN",
+   "date": "2026-11-23",
+   "urgent": "URGENT"
+  },
+  "T1131": {
+   "name": "NO-261123-S3",
+   "supplier": "Tata 500 PO dMRV · Naliya OWN",
+   "date": "2026-11-23",
+   "urgent": "URGENT"
+  },
+  "T1132": {
+   "name": "NO-261124-S1",
+   "supplier": "Tata 500 PO dMRV · Naliya OWN",
+   "date": "2026-11-24",
+   "urgent": "URGENT"
+  },
+  "T1133": {
+   "name": "NO-261124-S2",
+   "supplier": "Tata 500 PO dMRV · Naliya OWN",
+   "date": "2026-11-24",
+   "urgent": "URGENT"
+  },
+  "T1134": {
+   "name": "NO-261124-S3",
+   "supplier": "Tata 500 PO dMRV · Naliya OWN",
+   "date": "2026-11-24",
+   "urgent": "URGENT"
+  },
+  "T1135": {
+   "name": "NO-261125-S1",
+   "supplier": "Tata 500 PO dMRV · Naliya OWN",
+   "date": "2026-11-25",
+   "urgent": "URGENT"
+  },
+  "T1136": {
+   "name": "NO-261125-S2",
+   "supplier": "Tata 500 PO dMRV · Naliya OWN",
+   "date": "2026-11-25",
+   "urgent": "URGENT"
+  },
+  "T1137": {
+   "name": "NO-261125-S3",
+   "supplier": "Tata 500 PO dMRV · Naliya OWN",
+   "date": "2026-11-25",
+   "urgent": "URGENT"
+  },
+  "T1138": {
+   "name": "NO-261126-S1",
+   "supplier": "Tata 500 PO dMRV · Naliya OWN",
+   "date": "2026-11-26",
+   "urgent": "URGENT"
+  },
+  "T1139": {
+   "name": "NO-261126-S2",
+   "supplier": "Tata 500 PO dMRV · Naliya OWN",
+   "date": "2026-11-26",
+   "urgent": "URGENT"
+  },
+  "T1140": {
+   "name": "NO-261126-S3",
+   "supplier": "Tata 500 PO dMRV · Naliya OWN",
+   "date": "2026-11-26",
+   "urgent": "URGENT"
   }
  }
 }
