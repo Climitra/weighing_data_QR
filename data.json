@@ -81409,15 +81409,23 @@
     "T1005",
     "T1006",
     "T1007",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "at": 1795582091071,
+   "by": "labels page",
+   "claimAt": 1795673788846,
+   "claimBy": "Mohan",
+   "off": [
     "T1008",
     "T1009",
     "T1010",
     "T1011"
    ],
-   "at": 1795582091071,
-   "by": "labels page",
-   "claimAt": 1795673788846,
-   "claimBy": "Mohan"
+   "closedAt": 1796108775527,
+   "closedBy": "labels page"
   },
   "ASH B261125-5": {
    "test": "ASH",
@@ -81434,15 +81442,23 @@
     "T1005",
     "T1006",
     "T1007",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "at": 1795582091071,
+   "by": "labels page",
+   "claimAt": 1795673788846,
+   "claimBy": "Mohan",
+   "off": [
     "T1008",
     "T1009",
     "T1010",
     "T1011"
    ],
-   "at": 1795582091071,
-   "by": "labels page",
-   "claimAt": 1795673788846,
-   "claimBy": "Mohan"
+   "closedAt": 1796108775527,
+   "closedBy": "labels page"
   },
   "VM B261125-5": {
    "test": "VM",
@@ -81459,15 +81475,23 @@
     "T1005",
     "T1006",
     "T1007",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "at": 1795582091071,
+   "by": "labels page",
+   "claimAt": 1795673788846,
+   "claimBy": "Mohan",
+   "off": [
     "T1008",
     "T1009",
     "T1010",
     "T1011"
    ],
-   "at": 1795582091071,
-   "by": "labels page",
-   "claimAt": 1795673788846,
-   "claimBy": "Mohan"
+   "closedAt": 1796108775527,
+   "closedBy": "labels page"
   }
  },
  "cardsDeleted": {
