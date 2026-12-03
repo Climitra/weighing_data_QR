@@ -80692,7 +80692,9 @@
    "bal": 1,
    "start": 1796290678675,
    "mins": 60,
-   "by": "Supervisor (timer)"
+   "by": "Supervisor (timer)",
+   "outAt": 1796294317857,
+   "outBy": "Supervisor (timer)"
   },
   "2026-12-03-F1-mx7eicbx": {
    "rid": "2026-12-03-F1-mx7eicbx",
