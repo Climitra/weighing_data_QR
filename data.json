@@ -79406,563 +79406,67 @@
   }
  },
  "runs": {
-  "2026-11-23-O1-mwt17012": {
-   "rid": "2026-11-23-O1-mwt17012",
+  "2026-12-03-O1-mx79atrr": {
+   "rid": "2026-12-03-O1-mx79atrr",
    "place": "O1",
    "test": "MC",
    "tray": null,
    "items": [
     {
-     "h": "DISH 5",
-     "code": "T728",
-     "w2": 43.385
-    },
-    {
-     "h": "DISH 25",
-     "code": "T729",
-     "w2": 40.2965
-    },
-    {
-     "h": "DISH 6",
-     "code": "T954",
-     "w2": 43.7449
-    },
-    {
      "h": "DISH 20",
-     "code": "T955",
-     "w2": 41.6288
-    }
-   ],
-   "bal": 1,
-   "start": 1795424170214,
-   "mins": 60,
-   "by": "Supervisor (timer)",
-   "outAt": 1795427774168,
-   "outBy": "Supervisor (timer)"
-  },
-  "2026-11-23-F1-mwt2z6mf": {
-   "rid": "2026-11-23-F1-mwt2z6mf",
-   "place": "F1",
-   "test": "ASH",
-   "tray": "ASH B261123-1",
-   "items": [
-    {
-     "h": "ASH B261123-1-1",
-     "code": "T849",
-     "w2": 15.4659
-    },
-    {
-     "h": "ASH B261123-1-2",
-     "code": "T854",
-     "w2": 15.357
-    },
-    {
-     "h": "ASH B261123-1-3",
-     "code": "T914",
-     "w2": 15.0375
-    },
-    {
-     "h": "ASH B261123-1-4",
-     "code": "T954",
-     "w2": 15.944
-    },
-    {
-     "h": "ASH B261123-1-5",
-     "code": "T955",
-     "w2": 15.529
-    },
-    {
-     "h": "ASH B261123-1-6",
-     "code": "T1015",
-     "w2": 14.35
-    },
-    {
-     "h": "ASH B261123-1-7",
-     "code": "T1056",
-     "w2": 14.9992
-    }
-   ],
-   "bal": 1,
-   "start": 1795427164743,
-   "mins": 60,
-   "by": "Supervisor (timer)",
-   "outAt": 1795431722301,
-   "outBy": "Supervisor (timer)"
-  },
-  "2026-11-23-O2-mwt38zx7": {
-   "rid": "2026-11-23-O2-mwt38zx7",
-   "place": "O2",
-   "test": "MC",
-   "tray": null,
-   "items": [
-    {
-     "h": "DISH 22",
-     "code": "T953",
-     "w2": 44.9563
-    },
-    {
-     "h": "DISH 8",
-     "code": "T1066",
-     "w2": 39.9399
-    }
-   ],
-   "bal": 1,
-   "start": 1795427622619,
-   "mins": 60,
-   "by": "Supervisor (timer)",
-   "outAt": 1795432509118,
-   "outBy": "Supervisor (timer)"
-  },
-  "2026-11-23-F2-mwt3e6xl": {
-   "rid": "2026-11-23-F2-mwt3e6xl",
-   "place": "F2",
-   "test": "ASH",
-   "tray": "ASH B261123-3",
-   "items": [
-    {
-     "h": "ASH B261123-3-2",
-     "code": "T906",
-     "w2": 11.9163
-    },
-    {
-     "h": "ASH B261123-3-3",
-     "code": "T907",
-     "w2": 12.1448
-    },
-    {
-     "h": "ASH B261123-3-4",
-     "code": "T908",
-     "w2": 12.6641
-    },
-    {
-     "h": "ASH B261123-3-5",
-     "code": "T909",
-     "w2": 12.4886
-    },
-    {
-     "h": "ASH B261123-3-6",
-     "code": "T910",
-     "w2": 11.8259
-    },
-    {
-     "h": "ASH B261123-3-7",
-     "code": "T948",
-     "w2": 12.5844
-    },
-    {
-     "h": "ASH B261123-3-8",
-     "code": "T953",
-     "w2": 24.3369
-    }
-   ],
-   "bal": 1,
-   "start": 1795427864985,
-   "mins": 60,
-   "by": "Supervisor (timer)",
-   "outAt": 1795431724328,
-   "outBy": "Supervisor (timer)"
-  },
-  "2026-11-25-O1-mwvopqhj": {
-   "rid": "2026-11-25-O1-mwvopqhj",
-   "place": "O1",
-   "test": "MC",
-   "tray": null,
-   "items": [
-    {
-     "h": "DISH 1",
-     "code": "T964",
-     "w2": 42.6866
-    },
-    {
-     "h": "DISH 13",
-     "code": "T965",
-     "w2": 44.9191
-    },
-    {
-     "h": "DISH 14",
-     "code": "T966",
-     "w2": 42.7459
-    },
-    {
-     "h": "DISH 15",
-     "code": "T967",
-     "w2": 44.8592
-    },
-    {
-     "h": "DISH 17",
-     "code": "T968",
-     "w2": 44.9598
-    },
-    {
-     "h": "DISH 21",
-     "code": "T969",
-     "w2": 38.4238
-    },
-    {
-     "h": "DISH 22",
-     "code": "T970",
-     "w2": 40.8216
-    },
-    {
-     "h": "DISH 29",
-     "code": "T971",
-     "w2": 38.0249
-    },
-    {
-     "h": "DISH 48",
-     "code": "T972",
-     "w2": 43.2691
-    },
-    {
-     "h": "DISH 5",
-     "code": "T973",
-     "w2": 44.3865
-    },
-    {
-     "h": "DISH 20",
-     "code": "T974",
-     "w2": 43.7487
-    },
-    {
-     "h": "DISH 26",
-     "code": "T975",
-     "w2": 43.8301
-    }
-   ],
-   "bal": 1,
-   "start": 1795584607831,
-   "mins": 60,
-   "by": "Supervisor (timer)",
-   "outAt": 1795588223247,
-   "outBy": "Supervisor (timer)"
-  },
-  "2026-11-25-O2-mwvoxt3x": {
-   "rid": "2026-11-25-O2-mwvoxt3x",
-   "place": "O2",
-   "test": "MC",
-   "tray": null,
-   "items": [
-    {
-     "h": "DISH 16",
-     "code": "T976",
-     "w2": 41.9465
+     "code": "T1107",
+     "w2": 43.8325
     },
     {
      "h": "DISH 23",
-     "code": "T977",
-     "w2": 45.4076
-    },
-    {
-     "h": "DISH 28",
-     "code": "T978",
-     "w2": 42.5689
-    },
-    {
-     "h": "DISH 25",
-     "code": "T979",
-     "w2": 40.299
+     "code": "T1114",
+     "w2": 45.4095
     },
     {
      "h": "DISH 24",
-     "code": "T980",
-     "w2": 42.5609
+     "code": "T1115",
+     "w2": 39.2729
     },
     {
-     "h": "DISH 27",
-     "code": "T981",
-     "w2": 39.2689
-    }
-   ],
-   "bal": 1,
-   "start": 1795584984477,
-   "mins": 60,
-   "by": "Supervisor (timer)",
-   "outAt": 1795589050792,
-   "outBy": "Supervisor (timer)"
-  },
-  "2026-11-25-F1-mwvpofil": {
-   "rid": "2026-11-25-F1-mwvpofil",
-   "place": "F1",
-   "test": "ASH",
-   "tray": null,
-   "items": [],
-   "bal": 1,
-   "start": 1795586226573,
-   "mins": 60,
-   "by": "Supervisor (timer)",
-   "outAt": 1795590243616,
-   "outBy": "Supervisor (timer)"
-  },
-  "2026-11-25-F2-mwvpqu17": {
-   "rid": "2026-11-25-F2-mwvpqu17",
-   "place": "F2",
-   "test": "ASH",
-   "tray": "ASH B261125-2",
-   "items": [
-    {
-     "h": "ASH B261125-2-1",
-     "code": "T973",
-     "w2": 15.0106
-    },
-    {
-     "h": "ASH B261125-2-2",
-     "code": "T974",
-     "w2": 15.3359
-    },
-    {
-     "h": "ASH B261125-2-3",
-     "code": "T975",
-     "w2": 15.4801
-    },
-    {
-     "h": "ASH B261125-2-4",
-     "code": "T976",
-     "w2": 15.9595
-    },
-    {
-     "h": "ASH B261125-2-5",
-     "code": "T977",
-     "w2": 15.4687
-    },
-    {
-     "h": "ASH B261125-2-6",
-     "code": "T978",
-     "w2": 14.9503
-    },
-    {
-     "h": "ASH B261125-2-7",
-     "code": "T979",
-     "w2": 14.3497
-    },
-    {
-     "h": "ASH B261125-2-8",
-     "code": "T980",
-     "w2": 15.5677
-    },
-    {
-     "h": "ASH B261125-2-9",
-     "code": "T981",
-     "w2": 15.7999
-    }
-   ],
-   "bal": 1,
-   "start": 1795586338699,
-   "mins": 60,
-   "by": "Supervisor (timer)",
-   "outAt": 1795590244299,
-   "outBy": "Supervisor (timer)"
-  },
-  "2026-11-25-O1-mwvx2lvk": {
-   "rid": "2026-11-25-O1-mwvx2lvk",
-   "place": "O1",
-   "test": "MC",
-   "tray": null,
-   "items": [
-    {
-     "h": "DISH 6",
-     "code": "T982",
-     "w2": 41.6251
-    },
-    {
-     "h": "DISH 23",
-     "code": "T983",
-     "w2": 42.5697
+     "h": "DISH 19",
+     "code": "T1116",
+     "w2": 43.758
     },
     {
      "h": "DISH 5",
-     "code": "T984",
-     "w2": 43.3874
+     "code": "T1117",
+     "w2": 41.6259
     },
     {
      "h": "DISH 26",
-     "code": "T985",
-     "w2": 43.7452
+     "code": "T1118",
+     "w2": 41.945
     },
     {
      "h": "DISH 8",
-     "code": "T986",
-     "w2": 39.9385
+     "code": "T1119",
+     "w2": 39.9396
     },
     {
-     "h": "DISH 25",
-     "code": "T987",
-     "w2": 40.2984
+     "h": "DISH 6",
+     "code": "T1120",
+     "w2": 43.389
     },
     {
      "h": "DISH 28",
-     "code": "T988",
-     "w2": 43.8326
+     "code": "T1121",
+     "w2": 42.5688
     },
     {
      "h": "DISH 16",
-     "code": "T990",
-     "w2": 41.9444
-    },
-    {
-     "h": "DISH 20",
-     "code": "T991",
-     "w2": 45.4084
+     "code": "T1122",
+     "w2": 43.7496
     }
    ],
    "bal": 1,
-   "start": 1795598645312,
+   "start": 1796284312119,
    "mins": 60,
-   "by": "Supervisor (timer)",
-   "outAt": 1795602631029,
-   "outBy": "Supervisor (timer)"
-  },
-  "2026-11-25-F1-mwvzfaqp": {
-   "rid": "2026-11-25-F1-mwvzfaqp",
-   "place": "F1",
-   "test": "ASH",
-   "tray": null,
-   "items": [],
-   "bal": 1,
-   "start": 1795602596641,
-   "mins": 60,
-   "by": "Supervisor (timer)",
-   "outAt": 1795606973573,
-   "outBy": "Supervisor (timer)"
-  },
-  "2026-11-26-O1-mwx1fqsm": {
-   "rid": "2026-11-26-O1-mwx1fqsm",
-   "place": "O1",
-   "test": "MC",
-   "tray": null,
-   "items": [
-    {
-     "h": "DISH 1",
-     "code": "T992",
-     "w2": 42.6902
-    },
-    {
-     "h": "DISH 13",
-     "code": "T993",
-     "w2": 44.9141
-    },
-    {
-     "h": "DISH 14",
-     "code": "T994",
-     "w2": 42.7468
-    },
-    {
-     "h": "DISH 15",
-     "code": "T995",
-     "w2": 44.8565
-    },
-    {
-     "h": "DISH 17",
-     "code": "T996",
-     "w2": 44.9556
-    },
-    {
-     "h": "DISH 29",
-     "code": "T997",
-     "w2": 38.026
-    }
-   ],
-   "bal": 1,
-   "start": 1795666442854,
-   "mins": 60,
-   "by": "Supervisor (timer)",
-   "outAt": 1795670813470,
-   "outBy": "Supervisor (timer)"
-  },
-  "2026-11-26-F2-mwx2khvy": {
-   "rid": "2026-11-26-F2-mwx2khvy",
-   "place": "F2",
-   "test": "ASH",
-   "tray": null,
-   "items": [],
-   "bal": 1,
-   "start": 1795668344206,
-   "mins": 60,
-   "by": "Supervisor (timer)",
-   "outAt": 1795672542767,
-   "outBy": "Supervisor (timer)"
-  },
-  "2026-11-26-F1-mwx3rkrc": {
-   "rid": "2026-11-26-F1-mwx3rkrc",
-   "place": "F1",
-   "test": "VM",
-   "tray": null,
-   "items": [],
-   "bal": 1,
-   "start": 1795670354136,
-   "mins": 7,
-   "by": "Supervisor (timer)",
-   "outAt": 1795670803896,
-   "outBy": "Supervisor (timer)"
-  },
-  "2026-11-26-O1-mwx8in8k": {
-   "rid": "2026-11-26-O1-mwx8in8k",
-   "place": "O1",
-   "test": "MC",
-   "tray": null,
-   "items": [
-    {
-     "h": "DISH 1",
-     "code": "T1002",
-     "w2": 42.6911
-    },
-    {
-     "h": "DISH 13",
-     "code": "T1003",
-     "w2": 44.9193
-    },
-    {
-     "h": "DISH 14",
-     "code": "T1004",
-     "w2": 42.749
-    },
-    {
-     "h": "DISH 15",
-     "code": "T1005",
-     "w2": 44.857
-    },
-    {
-     "h": "DISH 17",
-     "code": "T1006",
-     "w2": 44.9578
-    },
-    {
-     "h": "DISH 29",
-     "code": "T1007",
-     "w2": 38.0246
-    }
-   ],
-   "bal": 1,
-   "start": 1795678335524,
-   "mins": 60,
-   "by": "Supervisor (timer)",
-   "outAt": 1795682383801,
-   "outBy": "Supervisor (timer)"
-  },
-  "2026-11-26-F2-mwx8j3i5": {
-   "rid": "2026-11-26-F2-mwx8j3i5",
-   "place": "F2",
-   "test": "ASH",
-   "tray": null,
-   "items": [],
-   "bal": 1,
-   "start": 1795678356605,
-   "mins": 60,
-   "by": "Supervisor (timer)",
-   "outAt": 1795683711707,
-   "outBy": "Supervisor (timer)"
-  },
-  "2026-11-26-F1-mwxazjb5": {
-   "rid": "2026-11-26-F1-mwxazjb5",
-   "place": "F1",
-   "test": "VM",
-   "tray": null,
-   "items": [],
-   "bal": 1,
-   "start": 1795682482817,
-   "mins": 7,
-   "by": "Supervisor (timer)",
-   "outAt": 1795682908454,
-   "outBy": "Supervisor (timer)"
+   "by": "Supervisor (timer)"
   }
  },
  "settings": {
