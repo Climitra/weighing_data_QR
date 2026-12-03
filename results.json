@@ -1,7 +1,7 @@
 {
  "app": "proximate-results",
  "version": 1,
- "generated": "2026-12-03T18:15:08+05:30",
+ "generated": "2026-12-03T23:00:07+05:30",
  "names_updated": "2026-12-02T15:02:20+05:30",
  "limits": {
   "MC": [
@@ -39,12 +39,12 @@
   "ash_db": "ash_ar / (100 - moisture) * 100",
   "fc": "100 minus the others, by difference"
  },
- "count": 420,
+ "count": 421,
  "counts": {
-  "complete": 403,
+  "complete": 404,
   "incomplete": 17,
   "not started": 0,
-  "awaiting approval": 15
+  "awaiting approval": 14
  },
  "results": [
   {
@@ -8786,6 +8786,32 @@
    "last_entry": "Girish | Moisture typed in from paper (results page) | 24-Nov-2026 00:10"
   },
   {
+   "code": "T1107",
+   "name": "KRUSHI-COTTON-01",
+   "supplier": "Climitra Lab Portal · Krushi Sarth",
+   "date": "2026-11-25",
+   "status": "complete",
+   "pending": [],
+   "moisture": 4.64,
+   "total_moisture": null,
+   "vm_loss": 24.27,
+   "vm_ar": 19.63,
+   "vm_db": 20.59,
+   "ash_ar": 21.18,
+   "ash_db": 22.21,
+   "fc_ar": 54.55,
+   "fc_db": 57.2,
+   "flags": [
+    "VM 20.59 % db above 17.5 % db",
+    "ASH 22.21 % db above 12 % db",
+    "FC 57.20 % db below 72 % db"
+   ],
+   "checks": [],
+   "last_entry": "Ramesh | Ash W3 | 03-Dec-2026 16:20",
+   "approved_by": "Girish",
+   "approved_at": "2026-12-03T22:59:53+05:30"
+  },
+  {
    "code": "T1114",
    "name": "NO-261117-S1",
    "supplier": "Tata 500 PO dMRV · Naliya OWN",
@@ -9154,19 +9180,6 @@
    "flags": [
     "ASH 27.20 % db above 12 % db",
     "FC 60.87 % db below 72 % db"
-   ],
-   "checks": []
-  },
-  {
-   "code": "T1107",
-   "name": "KRUSHI-COTTON-01",
-   "supplier": "Climitra Lab Portal · Krushi Sarth",
-   "date": "2026-11-25",
-   "status": "complete",
-   "flags": [
-    "VM 20.59 % db above 17.5 % db",
-    "ASH 22.21 % db above 12 % db",
-    "FC 57.20 % db below 72 % db"
    ],
    "checks": []
   },
