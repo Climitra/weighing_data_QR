@@ -1,7 +1,7 @@
 {
  "app": "proximate-retest",
  "version": 1,
- "generated": "2026-12-03T16:20:41+05:30",
+ "generated": "2026-12-03T16:21:35+05:30",
  "limits": {
   "MC": [
    1.5,
@@ -225,7 +225,7 @@
    "name": "NO-261117-S2",
    "supplier": "Tata 500 PO dMRV · Naliya OWN",
    "date": "2026-11-17",
-   "status": "incomplete",
+   "status": "complete",
    "flags": [
     "MC 1.25 % below 1.5 %"
    ],
@@ -235,7 +235,7 @@
    ],
    "moisture": 1.25,
    "vm_ar": 8.3,
-   "ash_ar": null,
+   "ash_ar": 2.0,
    "total_moisture": null,
    "approval_outdated": false
   },
