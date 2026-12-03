@@ -1,7 +1,7 @@
 {
  "app": "proximate-results",
  "version": 1,
- "generated": "2026-12-03T12:48:05+05:30",
+ "generated": "2026-12-03T12:48:32+05:30",
  "names_updated": "2026-12-02T15:02:20+05:30",
  "limits": {
   "MC": [
@@ -42,8 +42,8 @@
  "count": 408,
  "counts": {
   "complete": 399,
-  "incomplete": 8,
-  "not started": 1,
+  "incomplete": 9,
+  "not started": 0,
   "awaiting approval": 8
  },
  "results": [
@@ -8790,7 +8790,7 @@
    "name": "KRUSHI-COTTON-01",
    "supplier": "Climitra Lab Portal · Krushi Sarth",
    "date": "2026-11-25",
-   "status": "not started",
+   "status": "incomplete",
    "pending": [
     "MC",
     "VM",
@@ -8807,7 +8807,7 @@
    "fc_db": null,
    "flags": [],
    "checks": [],
-   "last_entry": ""
+   "last_entry": "Ramesh | Moisture W1 | 03-Dec-2026 12:48"
   }
  ],
  "awaiting_approval": [
