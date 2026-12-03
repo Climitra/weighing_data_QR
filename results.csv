@@ -311,7 +311,7 @@ T986,CH2/149,Tata 500 PO dMRV · Charanka 2 · Jumbo bag sampling,2026-10-31,com
 T988,CH2/151,Tata 500 PO dMRV · Charanka 2 · Jumbo bag sampling,2026-10-31,complete,,4.77,,16.39,11.63,12.21,8.75,9.19,74.86,78.6,,,,,Ramesh | Volatile Matter W3 | 25-Nov-2026 17:16
 T989,CH2/152,Tata 500 PO dMRV · Charanka 2 · Jumbo bag sampling,2026-10-31,incomplete,"Moisture, VM, Ash",,,,,,,,,,,,,,Ramesh | Volatile Matter W1 | 25-Nov-2026 12:06
 T990,CH2/153,Tata 500 PO dMRV · Charanka 2 · Jumbo bag sampling,2026-10-31,complete,,6.5,,17.28,10.78,11.53,7.79,8.34,74.92,80.13,,,,,Ramesh | Volatile Matter W3 | 25-Nov-2026 17:16
-T991,CH2/154,Tata 500 PO dMRV · Charanka 2 · Jumbo bag sampling,2026-10-31,incomplete,VM,3.76,,,,,2.21,2.29,,,,,,,GV | Volatile Matter reset | 03-Dec-2026 05:19
+T991,CH2/154,Tata 500 PO dMRV · Charanka 2 · Jumbo bag sampling,2026-10-31,incomplete,VM,3.76,,,,,2.21,2.29,,,,,,,Ramesh | Volatile Matter W3 | 25-Nov-2026 17:16
 T993,CH2/156,Tata 500 PO dMRV · Charanka 2 · Jumbo bag sampling,2026-10-31,complete,,4.22,,19.91,15.69,16.39,2.07,2.16,78.02,81.45,,,,,Mohan | Ash W3 | 26-Nov-2026 11:29
 T994,CH2/157,Tata 500 PO dMRV · Charanka 2 · Jumbo bag sampling,2026-10-31,complete,,4.38,,19.88,15.51,16.22,5.21,5.45,74.91,78.33,,,,,Mohan | Ash W3 | 26-Nov-2026 11:30
 T997,CH2/160,Tata 500 PO dMRV · Charanka 2 · Jumbo bag sampling,2026-10-31,complete,,3.55,,14.09,10.54,10.93,3.3,3.42,82.61,85.65,,,,,Mohan | Ash W3 | 26-Nov-2026 11:32
@@ -406,3 +406,4 @@ T1103,Adam retort-261115-P03,R&D Satapar Adam retort,2026-11-15,complete,,1.1,,8
 T1104,Adam retort-261115-P04,R&D Satapar Adam retort,2026-11-15,complete,,1.38,,9.96,8.58,8.7,9.72,9.85,80.32,81.44,MC 1.38 % below 1.5 %,,Girish,2026-11-24T07:57:14+05:30,Girish | Moisture typed in from paper (results page) | 23-Nov-2026 23:59
 T1105,Adam retort-261115-P05,R&D Satapar Adam retort,2026-11-15,complete,,1.59,,9.29,7.7,7.83,5.37,5.46,85.34,86.71,,,,,Girish | Moisture typed in from paper (results page) | 24-Nov-2026 00:08
 T1106,Adam retort-261115-P06,R&D Satapar Adam retort,2026-11-15,complete,,1.6,,8.18,6.58,6.69,7.71,7.84,84.11,85.47,,,,,Girish | Moisture typed in from paper (results page) | 24-Nov-2026 00:10
+T1107,KRUSHI-COTTON-01,Climitra Lab Portal · Krushi Sarth,2026-11-25,not started,"Moisture, VM, Ash",,,,,,,,,,,,,,
