@@ -1,7 +1,7 @@
 {
  "app": "proximate-results",
  "version": 1,
- "generated": "2026-12-03T16:05:28+05:30",
+ "generated": "2026-12-03T16:07:14+05:30",
  "names_updated": "2026-12-02T15:02:20+05:30",
  "limits": {
   "MC": [
@@ -8994,7 +8994,7 @@
    "fc_db": null,
    "flags": [],
    "checks": [],
-   "last_entry": "Ramesh | Moisture W1 | 03-Dec-2026 16:05"
+   "last_entry": "Ramesh | Moisture W2 | 03-Dec-2026 16:06"
   }
  ],
  "awaiting_approval": [
