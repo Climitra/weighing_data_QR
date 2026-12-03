@@ -1,7 +1,7 @@
 {
  "app": "proximate-results",
  "version": 1,
- "generated": "2026-12-03T15:10:49+05:30",
+ "generated": "2026-12-03T15:11:23+05:30",
  "names_updated": "2026-12-02T15:02:20+05:30",
  "limits": {
   "MC": [
@@ -8816,11 +8816,10 @@
    "date": "2026-11-17",
    "status": "incomplete",
    "pending": [
-    "MC",
     "VM",
     "ASH"
    ],
-   "moisture": null,
+   "moisture": 1.95,
    "total_moisture": null,
    "vm_loss": null,
    "vm_ar": null,
@@ -8831,7 +8830,7 @@
    "fc_db": null,
    "flags": [],
    "checks": [],
-   "last_entry": "Ramesh | Ash W2 | 03-Dec-2026 14:44"
+   "last_entry": "Ramesh | Moisture W3 | 03-Dec-2026 15:11"
   },
   {
    "code": "T1117",
