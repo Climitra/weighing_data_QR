@@ -1,7 +1,7 @@
 {
  "app": "proximate-results",
  "version": 1,
- "generated": "2026-12-03T18:11:16+05:30",
+ "generated": "2026-12-03T18:11:51+05:30",
  "names_updated": "2026-12-02T15:02:20+05:30",
  "limits": {
   "MC": [
@@ -9032,21 +9032,20 @@
    "date": "2026-11-23",
    "status": "incomplete",
    "pending": [
-    "MC",
     "ASH"
    ],
-   "moisture": null,
+   "moisture": 2.87,
    "total_moisture": null,
    "vm_loss": 12.25,
-   "vm_ar": null,
-   "vm_db": null,
+   "vm_ar": 9.38,
+   "vm_db": 9.66,
    "ash_ar": null,
    "ash_db": null,
    "fc_ar": null,
    "fc_db": null,
    "flags": [],
    "checks": [],
-   "last_entry": "Ramesh | Volatile Matter W3 | 03-Dec-2026 17:42"
+   "last_entry": "Ramesh | Moisture W3 | 03-Dec-2026 18:11"
   },
   {
    "code": "T1131",
