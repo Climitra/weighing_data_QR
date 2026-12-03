@@ -1,7 +1,7 @@
 {
  "app": "proximate-retest",
  "version": 1,
- "generated": "2026-12-03T16:14:43+05:30",
+ "generated": "2026-12-03T16:15:02+05:30",
  "limits": {
   "MC": [
    1.5,
@@ -249,7 +249,7 @@
     "MC"
    ],
    "moisture": 0.82,
-   "vm_ar": null,
+   "vm_ar": 7.62,
    "ash_ar": null,
    "total_moisture": null,
    "approval_outdated": false
