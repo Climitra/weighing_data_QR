@@ -416,7 +416,8 @@
   "T1004",
   "T1005",
   "T1006",
-  "T1007"
+  "T1007",
+  "T1107"
  ],
  "samples": {
   "T612": {
@@ -78615,6 +78616,53 @@
     "ASH": 1,
     "VM": 1
    }
+  },
+  "T1107": {
+   "tm": false,
+   "w": {
+    "MC": [
+     null,
+     null,
+     null
+    ],
+    "VM": [
+     null,
+     null,
+     null
+    ],
+    "ASH": [
+     null,
+     null,
+     null
+    ],
+    "TM": [
+     null,
+     null,
+     null
+    ]
+   },
+   "pct": {},
+   "last": "",
+   "ev": [
+    {
+     "id": "1796282270335-6zxhk",
+     "t": 1796282270335,
+     "by": "Ramesh",
+     "a": "hold",
+     "k": "MC",
+     "h": "DISH 20",
+     "b": 1
+    }
+   ],
+   "h": {
+    "MC": "DISH 20"
+   },
+   "ha": {
+    "MC": 1796282270335
+   },
+   "hb": {
+    "MC": 1
+   }
   }
  },
  "batches": {
@@ -81557,7 +81605,7 @@
   },
   "MC B261201-1": {
    "test": "MC",
-   "bal": 0,
+   "bal": 1,
    "batch": 1,
    "bid": "B261201-1",
    "day": "2026-12-01",
@@ -81576,11 +81624,13 @@
     "T1122"
    ],
    "at": 1796109062799,
-   "by": "labels page"
+   "by": "labels page",
+   "claimAt": 1796282269118,
+   "claimBy": "Ramesh"
   },
   "ASH B261201-1": {
    "test": "ASH",
-   "bal": 0,
+   "bal": 1,
    "batch": 1,
    "bid": "B261201-1",
    "day": "2026-12-01",
@@ -81599,11 +81649,13 @@
     "T1122"
    ],
    "at": 1796109062799,
-   "by": "labels page"
+   "by": "labels page",
+   "claimAt": 1796282269118,
+   "claimBy": "Ramesh"
   },
   "VM B261201-1": {
    "test": "VM",
-   "bal": 0,
+   "bal": 1,
    "batch": 1,
    "bid": "B261201-1",
    "day": "2026-12-01",
@@ -81622,7 +81674,9 @@
     "T1122"
    ],
    "at": 1796109062799,
-   "by": "labels page"
+   "by": "labels page",
+   "claimAt": 1796282269118,
+   "claimBy": "Ramesh"
   },
   "MC B261201-2": {
    "test": "MC",
