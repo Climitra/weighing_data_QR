@@ -1,4 +1,5 @@
 ﻿Changed at,Changed by,Action,Code,Sample name,Test,Weight,Old value (g),New value (g),Old result %,Old value saved by,Old value saved at,Restore of entry,Entry id
+03-Dec-2026 16:05,Ramesh,overwrite,T1126,NO-261122-S1,Moisture,W1,43.5682,41.5682,,Ramesh,03-Dec-2026 16:05,,1796294132498-fd8is
 03-Dec-2026 05:19,GV,reset,T991,CH2/154,Volatile Matter,W1,16.086,,,Ramesh,25-Nov-2026 12:11,,1796255397134-a78yr
 03-Dec-2026 05:19,GV,reset,T991,CH2/154,Volatile Matter,W2,17.0894,,,Ramesh,25-Nov-2026 12:12,,1796255397134-a78yr
 25-Nov-2026 11:09,Mohan,overwrite,T966,CH2/129,Ash,W1,11.0681,11.0673,,Mohan,25-Nov-2026 11:07,,1795585157170-6y1zb
