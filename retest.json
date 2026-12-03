@@ -1,7 +1,7 @@
 {
  "app": "proximate-retest",
  "version": 1,
- "generated": "2026-12-03T16:17:12+05:30",
+ "generated": "2026-12-03T16:20:41+05:30",
  "limits": {
   "MC": [
    1.5,
@@ -34,8 +34,8 @@
  "by_test": {
   "MC": 6,
   "VM": 3,
-  "ASH": 6,
-  "FC": 2,
+  "ASH": 7,
+  "FC": 3,
   "TM": 0
  },
  "samples": [
@@ -202,17 +202,21 @@
    "name": "KRUSHI-COTTON-01",
    "supplier": "Climitra Lab Portal · Krushi Sarth",
    "date": "2026-11-25",
-   "status": "incomplete",
+   "status": "complete",
    "flags": [
-    "VM 20.59 % db above 17.5 % db"
+    "VM 20.59 % db above 17.5 % db",
+    "ASH 22.21 % db above 12 % db",
+    "FC 57.20 % db below 72 % db"
    ],
    "checks": [],
    "retest": [
-    "VM"
+    "VM",
+    "ASH",
+    "FC"
    ],
    "moisture": 4.64,
    "vm_ar": 19.63,
-   "ash_ar": null,
+   "ash_ar": 21.18,
    "total_moisture": null,
    "approval_outdated": false
   },
