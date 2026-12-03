@@ -79466,7 +79466,9 @@
    "bal": 1,
    "start": 1796284312119,
    "mins": 60,
-   "by": "Supervisor (timer)"
+   "by": "Supervisor (timer)",
+   "outAt": 1796288195486,
+   "outBy": "Supervisor (timer)"
   }
  },
  "settings": {
