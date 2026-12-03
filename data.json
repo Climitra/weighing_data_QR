@@ -81431,6 +81431,68 @@
    "by": "Supervisor (timer)",
    "outAt": 1796293671861,
    "outBy": "Supervisor (timer)"
+  },
+  "2026-12-03-O1-mx7gossz": {
+   "rid": "2026-12-03-O1-mx7gossz",
+   "place": "O1",
+   "test": "MC",
+   "tray": null,
+   "items": [
+    {
+     "h": "DISH 24",
+     "code": "T1123",
+     "w2": 43.7471
+    },
+    {
+     "h": "DISH 8",
+     "code": "T1124",
+     "w2": 39.2679
+    },
+    {
+     "h": "DISH 25",
+     "code": "T1125",
+     "w2": 40.2998
+    },
+    {
+     "h": "DISH 6",
+     "code": "T1126",
+     "w2": 42.569
+    },
+    {
+     "h": "DISH 5",
+     "code": "T1127",
+     "w2": 43.8323
+    },
+    {
+     "h": "DISH 20",
+     "code": "T1128",
+     "w2": 41.6251
+    },
+    {
+     "h": "DISH 28",
+     "code": "T1129",
+     "w2": 45.4096
+    },
+    {
+     "h": "DISH 19",
+     "code": "T1130",
+     "w2": 39.9375
+    },
+    {
+     "h": "DISH 23",
+     "code": "T1131",
+     "w2": 43.7591
+    },
+    {
+     "h": "DISH 26",
+     "code": "T1132",
+     "w2": 41.9486
+    }
+   ],
+   "bal": 1,
+   "start": 1796296721363,
+   "mins": 60,
+   "by": "Supervisor (timer)"
   }
  },
  "settings": {
