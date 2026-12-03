@@ -1,7 +1,7 @@
 {
  "app": "proximate-results",
  "version": 1,
- "generated": "2026-12-03T16:22:15+05:30",
+ "generated": "2026-12-03T16:22:40+05:30",
  "names_updated": "2026-12-02T15:02:20+05:30",
  "limits": {
   "MC": [
@@ -41,8 +41,8 @@
  },
  "count": 415,
  "counts": {
-  "complete": 401,
-  "incomplete": 14,
+  "complete": 402,
+  "incomplete": 13,
   "not started": 0,
   "awaiting approval": 14
  },
@@ -8830,22 +8830,20 @@
    "name": "NO-261118-S2",
    "supplier": "Tata 500 PO dMRV · Naliya OWN",
    "date": "2026-11-18",
-   "status": "incomplete",
-   "pending": [
-    "ASH"
-   ],
+   "status": "complete",
+   "pending": [],
    "moisture": 3.21,
    "total_moisture": null,
    "vm_loss": 11.38,
    "vm_ar": 8.17,
    "vm_db": 8.44,
-   "ash_ar": null,
-   "ash_db": null,
-   "fc_ar": null,
-   "fc_db": null,
+   "ash_ar": 2.66,
+   "ash_db": 2.75,
+   "fc_ar": 85.97,
+   "fc_db": 88.82,
    "flags": [],
    "checks": [],
-   "last_entry": "Ramesh | Volatile Matter W3 | 03-Dec-2026 16:15"
+   "last_entry": "Ramesh | Ash W3 | 03-Dec-2026 16:22"
   },
   {
    "code": "T1119",
