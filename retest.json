@@ -1,7 +1,7 @@
 {
  "app": "proximate-retest",
  "version": 1,
- "generated": "2026-12-03T15:16:41+05:30",
+ "generated": "2026-12-03T16:14:04+05:30",
  "limits": {
   "MC": [
    1.5,
@@ -30,10 +30,10 @@
   "FC"
  ],
  "rule": "moisture, VM (db), ash (db), fixed carbon (db) or total moisture above the upper limit, below the lower limit, or negative, and not approved",
- "count": 13,
+ "count": 14,
  "by_test": {
   "MC": 6,
-  "VM": 2,
+  "VM": 3,
   "ASH": 6,
   "FC": 2,
   "TM": 0
@@ -194,6 +194,25 @@
    "moisture": 4.26,
    "vm_ar": 11.43,
    "ash_ar": 26.04,
+   "total_moisture": null,
+   "approval_outdated": false
+  },
+  {
+   "code": "T1107",
+   "name": "KRUSHI-COTTON-01",
+   "supplier": "Climitra Lab Portal · Krushi Sarth",
+   "date": "2026-11-25",
+   "status": "incomplete",
+   "flags": [
+    "VM 20.59 % db above 17.5 % db"
+   ],
+   "checks": [],
+   "retest": [
+    "VM"
+   ],
+   "moisture": 4.64,
+   "vm_ar": 19.63,
+   "ash_ar": null,
    "total_moisture": null,
    "approval_outdated": false
   },

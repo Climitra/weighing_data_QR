@@ -1,7 +1,7 @@
 {
  "app": "proximate-results",
  "version": 1,
- "generated": "2026-12-03T16:07:14+05:30",
+ "generated": "2026-12-03T16:14:04+05:30",
  "names_updated": "2026-12-02T15:02:20+05:30",
  "limits": {
   "MC": [
@@ -39,12 +39,12 @@
   "ash_db": "ash_ar / (100 - moisture) * 100",
   "fc": "100 minus the others, by difference"
  },
- "count": 416,
+ "count": 415,
  "counts": {
   "complete": 399,
-  "incomplete": 17,
+  "incomplete": 16,
   "not started": 0,
-  "awaiting approval": 13
+  "awaiting approval": 14
  },
  "results": [
   {
@@ -8786,29 +8786,6 @@
    "last_entry": "Girish | Moisture typed in from paper (results page) | 24-Nov-2026 00:10"
   },
   {
-   "code": "T1107",
-   "name": "KRUSHI-COTTON-01",
-   "supplier": "Climitra Lab Portal · Krushi Sarth",
-   "date": "2026-11-25",
-   "status": "incomplete",
-   "pending": [
-    "VM",
-    "ASH"
-   ],
-   "moisture": 4.64,
-   "total_moisture": null,
-   "vm_loss": null,
-   "vm_ar": null,
-   "vm_db": null,
-   "ash_ar": null,
-   "ash_db": null,
-   "fc_ar": null,
-   "fc_db": null,
-   "flags": [],
-   "checks": [],
-   "last_entry": "Ramesh | Volatile Matter W2 | 03-Dec-2026 15:20"
-  },
-  {
    "code": "T1114",
    "name": "NO-261117-S1",
    "supplier": "Tata 500 PO dMRV · Naliya OWN",
@@ -9086,6 +9063,17 @@
    "flags": [
     "ASH 27.20 % db above 12 % db",
     "FC 60.87 % db below 72 % db"
+   ],
+   "checks": []
+  },
+  {
+   "code": "T1107",
+   "name": "KRUSHI-COTTON-01",
+   "supplier": "Climitra Lab Portal · Krushi Sarth",
+   "date": "2026-11-25",
+   "status": "incomplete",
+   "flags": [
+    "VM 20.59 % db above 17.5 % db"
    ],
    "checks": []
   },
