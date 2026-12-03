@@ -1,7 +1,7 @@
 {
  "app": "proximate-results",
  "version": 1,
- "generated": "2026-12-03T12:54:12+05:30",
+ "generated": "2026-12-03T12:54:30+05:30",
  "names_updated": "2026-12-02T15:02:20+05:30",
  "limits": {
   "MC": [
@@ -39,11 +39,11 @@
   "ash_db": "ash_ar / (100 - moisture) * 100",
   "fc": "100 minus the others, by difference"
  },
- "count": 409,
+ "count": 410,
  "counts": {
   "complete": 399,
   "incomplete": 10,
-  "not started": 0,
+  "not started": 1,
   "awaiting approval": 8
  },
  "results": [
@@ -8832,6 +8832,30 @@
    "flags": [],
    "checks": [],
    "last_entry": "Ramesh | Moisture W2 | 03-Dec-2026 12:53"
+  },
+  {
+   "code": "T1115",
+   "name": "NO-261117-S2",
+   "supplier": "Tata 500 PO dMRV · Naliya OWN",
+   "date": "2026-11-17",
+   "status": "not started",
+   "pending": [
+    "MC",
+    "VM",
+    "ASH"
+   ],
+   "moisture": null,
+   "total_moisture": null,
+   "vm_loss": null,
+   "vm_ar": null,
+   "vm_db": null,
+   "ash_ar": null,
+   "ash_db": null,
+   "fc_ar": null,
+   "fc_db": null,
+   "flags": [],
+   "checks": [],
+   "last_entry": ""
   }
  ],
  "awaiting_approval": [
