@@ -1,7 +1,7 @@
 {
  "app": "proximate-results",
  "version": 1,
- "generated": "2026-12-04T11:00:35+05:30",
+ "generated": "2026-12-04T11:01:12+05:30",
  "names_updated": "2026-12-02T15:02:20+05:30",
  "limits": {
   "MC": [
@@ -42,8 +42,8 @@
  "count": 427,
  "counts": {
   "complete": 404,
-  "incomplete": 22,
-  "not started": 1,
+  "incomplete": 23,
+  "not started": 0,
   "awaiting approval": 14
  },
  "results": [
@@ -9214,7 +9214,7 @@
    "name": "NO-261126-S1",
    "supplier": "Tata 500 PO dMRV · Naliya OWN",
    "date": "2026-11-26",
-   "status": "not started",
+   "status": "incomplete",
    "pending": [
     "MC",
     "VM",
@@ -9231,7 +9231,7 @@
    "fc_db": null,
    "flags": [],
    "checks": [],
-   "last_entry": ""
+   "last_entry": "Ramesh | Moisture W1 | 04-Dec-2026 11:00"
   }
  ],
  "awaiting_approval": [
