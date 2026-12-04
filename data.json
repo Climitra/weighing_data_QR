@@ -437,7 +437,8 @@
   "T1130",
   "T1131",
   "T1132",
-  "T1133"
+  "T1133",
+  "T1134"
  ],
  "samples": {
   "T612": {
@@ -82212,6 +82213,33 @@
    "hb": {
     "MC": 1
    }
+  },
+  "T1134": {
+   "tm": false,
+   "w": {
+    "MC": [
+     null,
+     null,
+     null
+    ],
+    "VM": [
+     null,
+     null,
+     null
+    ],
+    "ASH": [
+     null,
+     null,
+     null
+    ],
+    "TM": [
+     null,
+     null,
+     null
+    ]
+   },
+   "pct": {},
+   "last": ""
   }
  },
  "batches": {
