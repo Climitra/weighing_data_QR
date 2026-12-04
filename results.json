@@ -1,7 +1,7 @@
 {
  "app": "proximate-results",
  "version": 1,
- "generated": "2026-12-04T14:47:49+05:30",
+ "generated": "2026-12-04T14:48:09+05:30",
  "names_updated": "2026-12-02T15:02:20+05:30",
  "limits": {
   "MC": [
@@ -9326,7 +9326,7 @@
    "name": "NO-261126-S1",
    "supplier": "Tata 500 PO dMRV · Naliya OWN",
    "date": "2026-11-26",
-   "status": "incomplete",
+   "status": "complete",
    "flags": [
     "MC 20.77 % above 10 %"
    ],
