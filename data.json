@@ -442,7 +442,8 @@
   "T1135",
   "T1136",
   "T1137",
-  "T1138"
+  "T1138",
+  "T1139"
  ],
  "samples": {
   "T612": {
@@ -82572,6 +82573,33 @@
    "hb": {
     "MC": 1
    }
+  },
+  "T1139": {
+   "tm": false,
+   "w": {
+    "MC": [
+     null,
+     null,
+     null
+    ],
+    "VM": [
+     null,
+     null,
+     null
+    ],
+    "ASH": [
+     null,
+     null,
+     null
+    ],
+    "TM": [
+     null,
+     null,
+     null
+    ]
+   },
+   "pct": {},
+   "last": ""
   }
  },
  "batches": {
