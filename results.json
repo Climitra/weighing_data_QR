@@ -1,7 +1,7 @@
 {
  "app": "proximate-results",
  "version": 1,
- "generated": "2026-12-04T12:16:54+05:30",
+ "generated": "2026-12-04T12:17:13+05:30",
  "names_updated": "2026-12-02T15:02:20+05:30",
  "limits": {
   "MC": [
@@ -41,8 +41,8 @@
  },
  "count": 429,
  "counts": {
-  "complete": 407,
-  "incomplete": 22,
+  "complete": 408,
+  "incomplete": 21,
   "not started": 0,
   "awaiting approval": 14
  },
@@ -8956,22 +8956,20 @@
    "name": "NO-261122-S1",
    "supplier": "Tata 500 PO dMRV · Naliya OWN",
    "date": "2026-11-22",
-   "status": "incomplete",
-   "pending": [
-    "ASH"
-   ],
+   "status": "complete",
+   "pending": [],
    "moisture": 1.56,
    "total_moisture": null,
    "vm_loss": 9.56,
    "vm_ar": 8.0,
    "vm_db": 8.13,
-   "ash_ar": null,
-   "ash_db": null,
-   "fc_ar": null,
-   "fc_db": null,
+   "ash_ar": 6.71,
+   "ash_db": 6.82,
+   "fc_ar": 83.73,
+   "fc_db": 85.05,
    "flags": [],
    "checks": [],
-   "last_entry": "Ramesh | Ash W2 | 04-Dec-2026 09:32"
+   "last_entry": "Ramesh | Ash W3 | 04-Dec-2026 12:16"
   },
   {
    "code": "T1127",
