@@ -84180,7 +84180,9 @@
    "bal": 1,
    "start": 1796373554650,
    "mins": 7,
-   "by": "Supervisor (timer)"
+   "by": "Supervisor (timer)",
+   "outAt": 1796373976346,
+   "outBy": "Supervisor (timer)"
   }
  },
  "settings": {
