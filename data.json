@@ -82167,7 +82167,27 @@
     ]
    },
    "pct": {},
-   "last": ""
+   "last": "",
+   "ev": [
+    {
+     "id": "1796361417739-ktge0",
+     "t": 1796361417739,
+     "by": "Ramesh",
+     "a": "hold",
+     "k": "MC",
+     "h": "DISH 25",
+     "b": 1
+    }
+   ],
+   "h": {
+    "MC": "DISH 25"
+   },
+   "ha": {
+    "MC": 1796361417739
+   },
+   "hb": {
+    "MC": 1
+   }
   }
  },
  "batches": {
@@ -85084,7 +85104,7 @@
   },
   "MC B261201-3": {
    "test": "MC",
-   "bal": 0,
+   "bal": 1,
    "batch": 3,
    "bid": "B261201-3",
    "day": "2026-12-01",
@@ -85101,11 +85121,13 @@
     "T1140"
    ],
    "at": 1796109253421,
-   "by": "labels page"
+   "by": "labels page",
+   "claimAt": 1796361413753,
+   "claimBy": "Ramesh"
   },
   "ASH B261201-3": {
    "test": "ASH",
-   "bal": 0,
+   "bal": 1,
    "batch": 3,
    "bid": "B261201-3",
    "day": "2026-12-01",
@@ -85122,11 +85144,13 @@
     "T1140"
    ],
    "at": 1796109253421,
-   "by": "labels page"
+   "by": "labels page",
+   "claimAt": 1796361413753,
+   "claimBy": "Ramesh"
   },
   "VM B261201-3": {
    "test": "VM",
-   "bal": 0,
+   "bal": 1,
    "batch": 3,
    "bid": "B261201-3",
    "day": "2026-12-01",
@@ -85143,7 +85167,9 @@
     "T1140"
    ],
    "at": 1796109253421,
-   "by": "labels page"
+   "by": "labels page",
+   "claimAt": 1796361413753,
+   "claimBy": "Ramesh"
   }
  },
  "cardsDeleted": {
