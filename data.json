@@ -83700,7 +83700,9 @@
    "bal": 1,
    "start": 1796363673109,
    "mins": 60,
-   "by": "Supervisor (timer)"
+   "by": "Supervisor (timer)",
+   "outAt": 1796367483144,
+   "outBy": "Supervisor (timer)"
   }
  },
  "settings": {
