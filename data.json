@@ -82759,7 +82759,7 @@
      null
     ],
     "ASH": [
-     null,
+     13.8433,
      null,
      null
     ],
@@ -82770,7 +82770,7 @@
     ]
    },
    "pct": {},
-   "last": "Ramesh | Volatile Matter W2 | 04-Dec-2026 12:05",
+   "last": "Ramesh | Ash W1 | 04-Dec-2026 12:32",
    "ev": [
     {
      "id": "1796361940572-kpizj",
@@ -82844,6 +82844,18 @@
      "by": "Ramesh",
      "a": "hold",
      "k": "ASH",
+     "h": "ASH B261201-3-4",
+     "b": 1
+    },
+    {
+     "id": "1796367779938-indwq",
+     "t": 1796367779938,
+     "by": "Ramesh",
+     "a": "w",
+     "k": "ASH",
+     "s": 1,
+     "v": 13.8433,
+     "o": null,
      "h": "ASH B261201-3-4",
      "b": 1
     }
