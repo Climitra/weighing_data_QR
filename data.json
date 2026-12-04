@@ -83191,7 +83191,9 @@
    "bal": 1,
    "start": 1796361181250,
    "mins": 60,
-   "by": "Supervisor (timer)"
+   "by": "Supervisor (timer)",
+   "outAt": 1796364887420,
+   "outBy": "Supervisor (timer)"
   },
   "2026-12-04-O1-mx8kjt3p": {
    "rid": "2026-12-04-O1-mx8kjt3p",
