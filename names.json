@@ -1,8 +1,8 @@
 {
  "app": "proximate-weighing-names",
- "updated": "2026-12-02T15:02:20+05:30",
+ "updated": "2026-12-05T14:02:14+05:30",
  "source": "sample_code / Name Tags",
- "count": 1140,
+ "count": 1142,
  "names": {
   "T01": {
    "name": "SUMRASAR-JB1-20261003",
@@ -6399,6 +6399,16 @@
    "name": "Rectangular open konti-ki-E2-T-R",
    "supplier": "R&D Satapar Rectangular open konti-ki Experiment 2",
    "date": "2026-11-29"
+  },
+  "T1146": {
+   "name": "GRN24216733",
+   "supplier": "Climitra Lab Portal · Jay Ambe Charcoal",
+   "date": "2026-11-05"
+  },
+  "T1147": {
+   "name": "CC-1141",
+   "supplier": "Climitra Lab Portal · Mayur",
+   "date": "2026-12-03"
   }
  }
 }
