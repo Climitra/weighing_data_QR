@@ -1,7 +1,7 @@
 {
  "app": "proximate-results",
  "version": 1,
- "generated": "2026-12-05T13:40:35+05:30",
+ "generated": "2026-12-05T13:45:11+05:30",
  "names_updated": "2026-12-02T15:02:20+05:30",
  "limits": {
   "MC": [
@@ -41,9 +41,9 @@
  },
  "count": 430,
  "counts": {
-  "complete": 421,
+  "complete": 422,
   "incomplete": 8,
-  "not started": 1,
+  "not started": 0,
   "awaiting approval": 18
  },
  "results": [
@@ -9236,24 +9236,20 @@
    "name": "Rectangular open konti-ki-E2-T-R",
    "supplier": "R&D Satapar Rectangular open konti-ki Experiment 2",
    "date": "2026-11-29",
-   "status": "not started",
-   "pending": [
-    "MC",
-    "VM",
-    "ASH"
-   ],
-   "moisture": null,
+   "status": "complete",
+   "pending": [],
+   "moisture": 3.05,
    "total_moisture": null,
-   "vm_loss": null,
-   "vm_ar": null,
-   "vm_db": null,
-   "ash_ar": null,
-   "ash_db": null,
-   "fc_ar": null,
-   "fc_db": null,
+   "vm_loss": 14.05,
+   "vm_ar": 11.0,
+   "vm_db": 11.35,
+   "ash_ar": 5.78,
+   "ash_db": 5.97,
+   "fc_ar": 80.17,
+   "fc_db": 82.69,
    "flags": [],
    "checks": [],
-   "last_entry": ""
+   "last_entry": "Girish | Moisture, Volatile Matter, Ash typed in from paper (results page) | 05-Dec-2026 13:44"
   }
  ],
  "awaiting_approval": [
