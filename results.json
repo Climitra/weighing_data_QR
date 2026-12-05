@@ -1,7 +1,7 @@
 {
  "app": "proximate-results",
  "version": 1,
- "generated": "2026-12-05T13:47:23+05:30",
+ "generated": "2026-12-05T13:49:56+05:30",
  "names_updated": "2026-12-02T15:02:20+05:30",
  "limits": {
   "MC": [
@@ -39,12 +39,12 @@
   "ash_db": "ash_ar / (100 - moisture) * 100",
   "fc": "100 minus the others, by difference"
  },
- "count": 433,
+ "count": 434,
  "counts": {
-  "complete": 425,
+  "complete": 426,
   "incomplete": 8,
   "not started": 0,
-  "awaiting approval": 15
+  "awaiting approval": 14
  },
  "results": [
   {
@@ -8832,6 +8832,30 @@
    "last_entry": "Ramesh | Ash W3 | 03-Dec-2026 16:20"
   },
   {
+   "code": "T1115",
+   "name": "NO-261117-S2",
+   "supplier": "Tata 500 PO dMRV · Naliya OWN",
+   "date": "2026-11-17",
+   "status": "complete",
+   "pending": [],
+   "moisture": 1.25,
+   "total_moisture": null,
+   "vm_loss": 9.55,
+   "vm_ar": 8.3,
+   "vm_db": 8.4,
+   "ash_ar": 2.0,
+   "ash_db": 2.02,
+   "fc_ar": 88.46,
+   "fc_db": 89.57,
+   "flags": [
+    "MC 1.25 % below 1.5 %"
+   ],
+   "checks": [],
+   "last_entry": "Ramesh | Ash W3 | 03-Dec-2026 16:21",
+   "approved_by": "Girish",
+   "approved_at": "2026-12-05T13:49:47+05:30"
+  },
+  {
    "code": "T1117",
    "name": "NO-261118-S1",
    "supplier": "Tata 500 PO dMRV · Naliya OWN",
@@ -9413,17 +9437,6 @@
    "flags": [
     "ASH 27.20 % db above 12 % db",
     "FC 60.87 % db below 72 % db"
-   ],
-   "checks": []
-  },
-  {
-   "code": "T1115",
-   "name": "NO-261117-S2",
-   "supplier": "Tata 500 PO dMRV · Naliya OWN",
-   "date": "2026-11-17",
-   "status": "complete",
-   "flags": [
-    "MC 1.25 % below 1.5 %"
    ],
    "checks": []
   },
