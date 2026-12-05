@@ -1,7 +1,7 @@
 {
  "app": "proximate-retest",
  "version": 1,
- "generated": "2026-12-05T16:11:53+05:30",
+ "generated": "2026-12-05T17:42:25+05:30",
  "limits": {
   "MC": [
    1.5,
@@ -30,15 +30,34 @@
   "FC"
  ],
  "rule": "moisture, VM (db), ash (db), fixed carbon (db) or total moisture above the upper limit, below the lower limit, or negative, and not approved",
- "count": 9,
+ "count": 10,
  "by_test": {
   "MC": 1,
-  "VM": 3,
+  "VM": 4,
   "ASH": 6,
   "FC": 2,
   "TM": 0
  },
  "samples": [
+  {
+   "code": "10",
+   "name": "",
+   "supplier": "",
+   "date": "",
+   "status": "complete",
+   "flags": [
+    "VM 18.09 % db above 17.5 % db"
+   ],
+   "checks": [],
+   "retest": [
+    "VM"
+   ],
+   "moisture": 4.44,
+   "vm_ar": 17.28,
+   "ash_ar": 2.86,
+   "total_moisture": null,
+   "approval_outdated": false
+  },
   {
    "code": "T966",
    "name": "CH2/129",

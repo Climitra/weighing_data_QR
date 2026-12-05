@@ -1,7 +1,7 @@
 {
  "app": "proximate-results",
  "version": 1,
- "generated": "2026-12-05T17:42:06+05:30",
+ "generated": "2026-12-05T17:42:25+05:30",
  "names_updated": "2026-12-05T14:02:14+05:30",
  "limits": {
   "MC": [
@@ -39,12 +39,12 @@
   "ash_db": "ash_ar / (100 - moisture) * 100",
   "fc": "100 minus the others, by difference"
  },
- "count": 480,
+ "count": 479,
  "counts": {
   "complete": 441,
-  "incomplete": 9,
+  "incomplete": 8,
   "not started": 30,
-  "awaiting approval": 9
+  "awaiting approval": 10
  },
  "results": [
   {
@@ -226,28 +226,6 @@
    "flags": [],
    "checks": [],
    "last_entry": "Ramesh | Volatile Matter W3 | 05-Dec-2026 17:41"
-  },
-  {
-   "code": "10",
-   "name": "",
-   "supplier": "",
-   "date": "",
-   "status": "incomplete",
-   "pending": [
-    "VM"
-   ],
-   "moisture": 4.44,
-   "total_moisture": null,
-   "vm_loss": null,
-   "vm_ar": null,
-   "vm_db": null,
-   "ash_ar": 2.86,
-   "ash_db": 2.99,
-   "fc_ar": null,
-   "fc_db": null,
-   "flags": [],
-   "checks": [],
-   "last_entry": "Ramesh | Ash W3 | 05-Dec-2026 17:27"
   },
   {
    "code": "11",
@@ -10415,6 +10393,17 @@
   }
  ],
  "awaiting_approval": [
+  {
+   "code": "10",
+   "name": "",
+   "supplier": "",
+   "date": "",
+   "status": "complete",
+   "flags": [
+    "VM 18.09 % db above 17.5 % db"
+   ],
+   "checks": []
+  },
   {
    "code": "T966",
    "name": "CH2/129",
