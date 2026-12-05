@@ -1,7 +1,7 @@
 {
  "app": "proximate-results",
  "version": 1,
- "generated": "2026-12-05T13:50:10+05:30",
+ "generated": "2026-12-05T13:50:25+05:30",
  "names_updated": "2026-12-02T15:02:20+05:30",
  "limits": {
   "MC": [
@@ -39,12 +39,12 @@
   "ash_db": "ash_ar / (100 - moisture) * 100",
   "fc": "100 minus the others, by difference"
  },
- "count": 435,
+ "count": 437,
  "counts": {
-  "complete": 427,
+  "complete": 429,
   "incomplete": 8,
   "not started": 0,
-  "awaiting approval": 13
+  "awaiting approval": 11
  },
  "results": [
   {
@@ -8940,6 +8940,54 @@
    "last_entry": "Ramesh | Ash W3 | 03-Dec-2026 16:22"
   },
   {
+   "code": "T1120",
+   "name": "NO-261119-S1",
+   "supplier": "Tata 500 PO dMRV · Naliya OWN",
+   "date": "2026-11-19",
+   "status": "complete",
+   "pending": [],
+   "moisture": 0.79,
+   "total_moisture": null,
+   "vm_loss": 9.9,
+   "vm_ar": 9.11,
+   "vm_db": 9.18,
+   "ash_ar": 5.0,
+   "ash_db": 5.04,
+   "fc_ar": 85.11,
+   "fc_db": 85.78,
+   "flags": [
+    "MC 0.79 % below 1.5 %"
+   ],
+   "checks": [],
+   "last_entry": "Ramesh | Ash W3 | 03-Dec-2026 16:22",
+   "approved_by": "Girish",
+   "approved_at": "2026-12-05T13:50:10+05:30"
+  },
+  {
+   "code": "T1121",
+   "name": "NO-261119-S2",
+   "supplier": "Tata 500 PO dMRV · Naliya OWN",
+   "date": "2026-11-19",
+   "status": "complete",
+   "pending": [],
+   "moisture": 0.62,
+   "total_moisture": null,
+   "vm_loss": 10.15,
+   "vm_ar": 9.53,
+   "vm_db": 9.59,
+   "ash_ar": 5.0,
+   "ash_db": 5.03,
+   "fc_ar": 84.86,
+   "fc_db": 85.38,
+   "flags": [
+    "MC 0.62 % below 1.5 %"
+   ],
+   "checks": [],
+   "last_entry": "Ramesh | Ash W3 | 03-Dec-2026 16:23",
+   "approved_by": "Girish",
+   "approved_at": "2026-12-05T13:50:18+05:30"
+  },
+  {
    "code": "T1123",
    "name": "NO-261121-S1",
    "supplier": "Tata 500 PO dMRV · Naliya OWN",
@@ -9461,28 +9509,6 @@
    "flags": [
     "ASH 27.20 % db above 12 % db",
     "FC 60.87 % db below 72 % db"
-   ],
-   "checks": []
-  },
-  {
-   "code": "T1120",
-   "name": "NO-261119-S1",
-   "supplier": "Tata 500 PO dMRV · Naliya OWN",
-   "date": "2026-11-19",
-   "status": "complete",
-   "flags": [
-    "MC 0.79 % below 1.5 %"
-   ],
-   "checks": []
-  },
-  {
-   "code": "T1121",
-   "name": "NO-261119-S2",
-   "supplier": "Tata 500 PO dMRV · Naliya OWN",
-   "date": "2026-11-19",
-   "status": "complete",
-   "flags": [
-    "MC 0.62 % below 1.5 %"
    ],
    "checks": []
   },
