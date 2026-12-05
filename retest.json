@@ -1,7 +1,7 @@
 {
  "app": "proximate-retest",
  "version": 1,
- "generated": "2026-12-05T13:47:12+05:30",
+ "generated": "2026-12-05T13:47:23+05:30",
  "limits": {
   "MC": [
    1.5,
@@ -30,9 +30,9 @@
   "FC"
  ],
  "rule": "moisture, VM (db), ash (db), fixed carbon (db) or total moisture above the upper limit, below the lower limit, or negative, and not approved",
- "count": 16,
+ "count": 15,
  "by_test": {
-  "MC": 8,
+  "MC": 7,
   "VM": 2,
   "ASH": 7,
   "FC": 2,
@@ -327,25 +327,6 @@
    "moisture": 2.6,
    "vm_ar": 8.84,
    "ash_ar": 11.92,
-   "total_moisture": null,
-   "approval_outdated": false
-  },
-  {
-   "code": "T1138",
-   "name": "NO-261126-S1",
-   "supplier": "Tata 500 PO dMRV · Naliya OWN",
-   "date": "2026-11-26",
-   "status": "complete",
-   "flags": [
-    "MC 20.77 % above 10 %"
-   ],
-   "checks": [],
-   "retest": [
-    "MC"
-   ],
-   "moisture": 20.77,
-   "vm_ar": 6.92,
-   "ash_ar": 4.27,
    "total_moisture": null,
    "approval_outdated": false
   }
