@@ -1,7 +1,7 @@
 {
  "app": "proximate-results",
  "version": 1,
- "generated": "2026-12-05T17:06:46+05:30",
+ "generated": "2026-12-05T17:07:27+05:30",
  "names_updated": "2026-12-05T14:02:14+05:30",
  "limits": {
   "MC": [
@@ -173,11 +173,10 @@
    "date": "",
    "status": "incomplete",
    "pending": [
-    "MC",
     "VM",
     "ASH"
    ],
-   "moisture": null,
+   "moisture": 5.88,
    "total_moisture": null,
    "vm_loss": null,
    "vm_ar": null,
@@ -188,7 +187,7 @@
    "fc_db": null,
    "flags": [],
    "checks": [],
-   "last_entry": "Ramesh | Volatile Matter W2 | 05-Dec-2026 16:14"
+   "last_entry": "Ramesh | Moisture W3 | 05-Dec-2026 17:07"
   },
   {
    "code": "07",
