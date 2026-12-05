@@ -88862,7 +88862,7 @@
   },
   "MC B261205-2": {
    "test": "MC",
-   "bal": 0,
+   "bal": 1,
    "batch": 2,
    "bid": "B261205-2",
    "day": "2026-12-05",
@@ -88881,11 +88881,13 @@
     "10"
    ],
    "at": 1796461126051,
-   "by": "labels page"
+   "by": "labels page",
+   "claimAt": 1796462382903,
+   "claimBy": "Ramesh"
   },
   "ASH B261205-2": {
    "test": "ASH",
-   "bal": 0,
+   "bal": 1,
    "batch": 2,
    "bid": "B261205-2",
    "day": "2026-12-05",
@@ -88904,11 +88906,13 @@
     "10"
    ],
    "at": 1796461126051,
-   "by": "labels page"
+   "by": "labels page",
+   "claimAt": 1796462382903,
+   "claimBy": "Ramesh"
   },
   "VM B261205-2": {
    "test": "VM",
-   "bal": 0,
+   "bal": 1,
    "batch": 2,
    "bid": "B261205-2",
    "day": "2026-12-05",
@@ -88927,7 +88931,9 @@
     "10"
    ],
    "at": 1796461126051,
-   "by": "labels page"
+   "by": "labels page",
+   "claimAt": 1796462382903,
+   "claimBy": "Ramesh"
   },
   "MC B261205-3": {
    "test": "MC",
