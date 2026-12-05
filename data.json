@@ -87741,7 +87741,9 @@
    "bal": 1,
    "start": 1796466610066,
    "mins": 60,
-   "by": "Supervisor (timer)"
+   "by": "Supervisor (timer)",
+   "outAt": 1796470533571,
+   "outBy": "Supervisor (timer)"
   },
   "2026-12-05-F1-mxaax2tw": {
    "rid": "2026-12-05-F1-mxaax2tw",
