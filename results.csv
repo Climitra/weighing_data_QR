@@ -1,5 +1,5 @@
 ﻿Code,Sample name,Supplier,Date,Status,Pending,Moisture %,Total moisture %,VM loss %,VM (ar) %,VM (db) %,Ash (ar) %,Ash (db) %,FC (ar) %,FC (db) %,Flags,Checks,Approved by,Approved at,Last entry
-01,,,,incomplete,"Moisture, VM, Ash",,,,,,,,,,,,,,Ramesh | Volatile Matter W2 | 05-Dec-2026 16:04
+01,,,,incomplete,"VM, Ash",5.23,,,,,,,,,,,,,Ramesh | Moisture W3 | 05-Dec-2026 17:06
 02,,,,incomplete,"Moisture, VM, Ash",,,,,,,,,,,,,,Ramesh | Volatile Matter W2 | 05-Dec-2026 16:05
 03,,,,incomplete,"Moisture, VM, Ash",,,,,,,,,,,,,,Ramesh | Volatile Matter W2 | 05-Dec-2026 16:07
 04,,,,incomplete,"Moisture, VM, Ash",,,,,,,,,,,,,,Ramesh | Volatile Matter W2 | 05-Dec-2026 16:09
