@@ -1,7 +1,7 @@
 {
  "app": "proximate-results",
  "version": 1,
- "generated": "2026-12-05T17:41:51+05:30",
+ "generated": "2026-12-05T17:42:06+05:30",
  "names_updated": "2026-12-05T14:02:14+05:30",
  "limits": {
   "MC": [
@@ -41,8 +41,8 @@
  },
  "count": 480,
  "counts": {
-  "complete": 440,
-  "incomplete": 10,
+  "complete": 441,
+  "incomplete": 9,
   "not started": 30,
   "awaiting approval": 9
  },
@@ -212,22 +212,20 @@
    "name": "",
    "supplier": "",
    "date": "",
-   "status": "incomplete",
-   "pending": [
-    "VM"
-   ],
+   "status": "complete",
+   "pending": [],
    "moisture": 4.73,
    "total_moisture": null,
-   "vm_loss": null,
-   "vm_ar": null,
-   "vm_db": null,
+   "vm_loss": 18.65,
+   "vm_ar": 13.93,
+   "vm_db": 14.62,
    "ash_ar": 3.54,
    "ash_db": 3.72,
-   "fc_ar": null,
-   "fc_db": null,
+   "fc_ar": 77.8,
+   "fc_db": 81.66,
    "flags": [],
    "checks": [],
-   "last_entry": "Ramesh | Ash W3 | 05-Dec-2026 17:27"
+   "last_entry": "Ramesh | Volatile Matter W3 | 05-Dec-2026 17:41"
   },
   {
    "code": "10",
