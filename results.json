@@ -1,7 +1,7 @@
 {
  "app": "proximate-results",
  "version": 1,
- "generated": "2026-12-05T17:42:25+05:30",
+ "generated": "2026-12-05T19:43:36+05:30",
  "names_updated": "2026-12-05T14:02:14+05:30",
  "limits": {
   "MC": [
@@ -39,12 +39,12 @@
   "ash_db": "ash_ar / (100 - moisture) * 100",
   "fc": "100 minus the others, by difference"
  },
- "count": 479,
+ "count": 480,
  "counts": {
-  "complete": 441,
+  "complete": 442,
   "incomplete": 8,
   "not started": 30,
-  "awaiting approval": 10
+  "awaiting approval": 9
  },
  "results": [
   {
@@ -10390,6 +10390,30 @@
    "flags": [],
    "checks": [],
    "last_entry": "Girish | Moisture, Volatile Matter, Ash typed in from paper (results page) | 05-Dec-2026 13:44"
+  },
+  {
+   "code": "T1146",
+   "name": "GRN24216733",
+   "supplier": "Climitra Lab Portal · Jay Ambe Charcoal",
+   "date": "2026-11-05",
+   "status": "complete",
+   "pending": [],
+   "moisture": 3.43,
+   "total_moisture": null,
+   "vm_loss": 23.99,
+   "vm_ar": 20.56,
+   "vm_db": 21.29,
+   "ash_ar": 2.78,
+   "ash_db": 2.88,
+   "fc_ar": 73.23,
+   "fc_db": 75.84,
+   "flags": [
+    "VM 21.29 % db above 17.5 % db"
+   ],
+   "checks": [],
+   "last_entry": "Girish | Moisture, Volatile Matter, Ash typed in from paper (results page) | 05-Dec-2026 16:11",
+   "approved_by": "Girish",
+   "approved_at": "2026-12-05T19:43:26+05:30"
   }
  ],
  "awaiting_approval": [
@@ -10492,17 +10516,6 @@
    "flags": [
     "ASH 27.20 % db above 12 % db",
     "FC 60.87 % db below 72 % db"
-   ],
-   "checks": []
-  },
-  {
-   "code": "T1146",
-   "name": "GRN24216733",
-   "supplier": "Climitra Lab Portal · Jay Ambe Charcoal",
-   "date": "2026-11-05",
-   "status": "complete",
-   "flags": [
-    "VM 21.29 % db above 17.5 % db"
    ],
    "checks": []
   }
