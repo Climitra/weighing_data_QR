@@ -1,5 +1,5 @@
 ﻿Code,Sample name,Supplier,Date,Status,Pending,Moisture %,Total moisture %,VM loss %,VM (ar) %,VM (db) %,Ash (ar) %,Ash (db) %,FC (ar) %,FC (db) %,Flags,Checks,Approved by,Approved at,Last entry
-01,,,,not started,"Moisture, VM, Ash",,,,,,,,,,,,,,
+01,,,,incomplete,"Moisture, VM, Ash",,,,,,,,,,,,,,Ramesh | Moisture W1 | 05-Dec-2026 14:50
 02,,,,not started,"Moisture, VM, Ash",,,,,,,,,,,,,,
 03,,,,not started,"Moisture, VM, Ash",,,,,,,,,,,,,,
 04,,,,not started,"Moisture, VM, Ash",,,,,,,,,,,,,,
