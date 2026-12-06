@@ -89029,7 +89029,9 @@
    "bal": 1,
    "start": 1796528482429,
    "mins": 60,
-   "by": "Supervisor (timer)"
+   "by": "Supervisor (timer)",
+   "outAt": 1796532883099,
+   "outBy": "Supervisor (timer)"
   },
   "2026-12-06-F2-mxbb89y4": {
    "rid": "2026-12-06-F2-mxbb89y4",
