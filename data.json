@@ -90830,7 +90830,7 @@
   },
   "MC B261205-3": {
    "test": "MC",
-   "bal": 0,
+   "bal": 1,
    "batch": 3,
    "bid": "B261205-3",
    "day": "2026-12-05",
@@ -90849,11 +90849,13 @@
     "20"
    ],
    "at": 1796461228785,
-   "by": "labels page"
+   "by": "labels page",
+   "claimAt": 1796526363715,
+   "claimBy": "Ramesh"
   },
   "ASH B261205-3": {
    "test": "ASH",
-   "bal": 0,
+   "bal": 1,
    "batch": 3,
    "bid": "B261205-3",
    "day": "2026-12-05",
@@ -90872,11 +90874,13 @@
     "20"
    ],
    "at": 1796461228785,
-   "by": "labels page"
+   "by": "labels page",
+   "claimAt": 1796526363715,
+   "claimBy": "Ramesh"
   },
   "VM B261205-3": {
    "test": "VM",
-   "bal": 0,
+   "bal": 1,
    "batch": 3,
    "bid": "B261205-3",
    "day": "2026-12-05",
@@ -90895,7 +90899,9 @@
     "20"
    ],
    "at": 1796461228785,
-   "by": "labels page"
+   "by": "labels page",
+   "claimAt": 1796526363715,
+   "claimBy": "Ramesh"
   }
  },
  "cardsDeleted": {
