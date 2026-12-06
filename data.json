@@ -88656,6 +88656,68 @@
    "by": "Supervisor (timer)",
    "outAt": 1796468955438,
    "outBy": "Supervisor (timer)"
+  },
+  "2026-12-06-O2-mxbao8sd": {
+   "rid": "2026-12-06-O2-mxbao8sd",
+   "place": "O2",
+   "test": "MC",
+   "tray": null,
+   "items": [
+    {
+     "h": "DISH 25",
+     "code": "11",
+     "w2": 39.939
+    },
+    {
+     "h": "DISH 26",
+     "code": "12",
+     "w2": 41.622
+    },
+    {
+     "h": "DISH 23",
+     "code": "13",
+     "w2": 43.8284
+    },
+    {
+     "h": "DISH 5",
+     "code": "14",
+     "w2": 43.7485
+    },
+    {
+     "h": "DISH 24",
+     "code": "15",
+     "w2": 41.9483
+    },
+    {
+     "h": "DISH 28",
+     "code": "16",
+     "w2": 39.2692
+    },
+    {
+     "h": "DISH 8",
+     "code": "17",
+     "w2": 40.2968
+    },
+    {
+     "h": "DISH 19",
+     "code": "18",
+     "w2": 45.4081
+    },
+    {
+     "h": "DISH 6",
+     "code": "19",
+     "w2": 43.7539
+    },
+    {
+     "h": "DISH 20",
+     "code": "20",
+     "w2": 42.5682
+    }
+   ],
+   "bal": 1,
+   "start": 1796528482429,
+   "mins": 60,
+   "by": "Supervisor (timer)"
   }
  },
  "settings": {
