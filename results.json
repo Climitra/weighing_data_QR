@@ -1,7 +1,7 @@
 {
  "app": "proximate-results",
  "version": 1,
- "generated": "2026-12-06T08:44:46+05:30",
+ "generated": "2026-12-06T08:45:22+05:30",
  "names_updated": "2026-12-05T14:02:14+05:30",
  "limits": {
   "MC": [
@@ -42,8 +42,8 @@
  "count": 481,
  "counts": {
   "complete": 443,
-  "incomplete": 10,
-  "not started": 28,
+  "incomplete": 11,
+  "not started": 27,
   "awaiting approval": 8
  },
  "results": [
@@ -304,7 +304,7 @@
    "name": "",
    "supplier": "",
    "date": "",
-   "status": "not started",
+   "status": "incomplete",
    "pending": [
     "MC",
     "VM",
@@ -321,7 +321,7 @@
    "fc_db": null,
    "flags": [],
    "checks": [],
-   "last_entry": ""
+   "last_entry": "Ramesh | Moisture W1 | 06-Dec-2026 08:45"
   },
   {
    "code": "14",
