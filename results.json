@@ -1,7 +1,7 @@
 {
  "app": "proximate-results",
  "version": 1,
- "generated": "2026-12-06T10:37:31+05:30",
+ "generated": "2026-12-06T10:37:48+05:30",
  "names_updated": "2026-12-05T14:02:14+05:30",
  "limits": {
   "MC": [
@@ -280,21 +280,20 @@
    "date": "",
    "status": "incomplete",
    "pending": [
-    "VM",
-    "ASH"
+    "VM"
    ],
    "moisture": 4.77,
    "total_moisture": null,
    "vm_loss": null,
    "vm_ar": null,
    "vm_db": null,
-   "ash_ar": null,
-   "ash_db": null,
+   "ash_ar": 3.15,
+   "ash_db": 3.31,
    "fc_ar": null,
    "fc_db": null,
    "flags": [],
    "checks": [],
-   "last_entry": "Ramesh | Moisture W3 | 06-Dec-2026 10:30"
+   "last_entry": "Ramesh | Ash W3 | 06-Dec-2026 10:37"
   },
   {
    "code": "13",
