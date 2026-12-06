@@ -1,7 +1,7 @@
 {
  "app": "proximate-results",
  "version": 1,
- "generated": "2026-12-06T12:04:43+05:30",
+ "generated": "2026-12-06T12:05:08+05:30",
  "names_updated": "2026-12-05T14:02:14+05:30",
  "limits": {
   "MC": [
@@ -41,8 +41,8 @@
  },
  "count": 481,
  "counts": {
-  "complete": 448,
-  "incomplete": 13,
+  "complete": 450,
+  "incomplete": 11,
   "not started": 20,
   "awaiting approval": 8
  },
@@ -356,44 +356,40 @@
    "name": "",
    "supplier": "",
    "date": "",
-   "status": "incomplete",
-   "pending": [
-    "VM"
-   ],
+   "status": "complete",
+   "pending": [],
    "moisture": 4.93,
    "total_moisture": null,
-   "vm_loss": null,
-   "vm_ar": null,
-   "vm_db": null,
+   "vm_loss": 18.9,
+   "vm_ar": 13.96,
+   "vm_db": 14.69,
    "ash_ar": 3.46,
    "ash_db": 3.63,
-   "fc_ar": null,
-   "fc_db": null,
+   "fc_ar": 77.65,
+   "fc_db": 81.68,
    "flags": [],
    "checks": [],
-   "last_entry": "Ramesh | Volatile Matter W2 | 06-Dec-2026 11:24"
+   "last_entry": "Ramesh | Volatile Matter W3 | 06-Dec-2026 12:04"
   },
   {
    "code": "17",
    "name": "",
    "supplier": "",
    "date": "",
-   "status": "incomplete",
-   "pending": [
-    "VM"
-   ],
+   "status": "complete",
+   "pending": [],
    "moisture": 4.45,
    "total_moisture": null,
-   "vm_loss": null,
-   "vm_ar": null,
-   "vm_db": null,
+   "vm_loss": 19.28,
+   "vm_ar": 14.83,
+   "vm_db": 15.52,
    "ash_ar": 3.31,
    "ash_db": 3.46,
-   "fc_ar": null,
-   "fc_db": null,
+   "fc_ar": 77.41,
+   "fc_db": 81.01,
    "flags": [],
    "checks": [],
-   "last_entry": "Ramesh | Volatile Matter W2 | 06-Dec-2026 11:25"
+   "last_entry": "Ramesh | Volatile Matter W3 | 06-Dec-2026 12:04"
   },
   {
    "code": "18",
